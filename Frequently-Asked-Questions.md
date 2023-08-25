@@ -1,6 +1,6 @@
 # 1. Setup Phase
 
-## * Error: Validation: Unknown opcode 192
+## Error: Validation: Unknown opcode 192
 
 The reason is we have not support the opcode which is not belong the standard WASM mvp. However,
 you can eliminate the opcode with a third-party tool `wasm-opt`. 
